@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Phase 43. side_w = width of the sidebar (slim icon rail); wide tablets: values-sw600dp-w840dp -->
+    <dimen name="side_w">76dp</dimen>
+    <!-- corner radius of the top banner -->
+    <dimen name="banner_radius">12dp</dimen>
+    <!-- side padding of the Browse / My List / Settings screens -->
+    <dimen name="page_pad">16dp</dimen>
+    <dimen name="settings_pad">16dp</dimen>
+    <!-- top padding of the Home screen -->
+    <dimen name="home_top">12dp</dimen>
+</resources>

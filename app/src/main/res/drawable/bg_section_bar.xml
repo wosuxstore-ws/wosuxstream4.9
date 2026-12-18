@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Phase 43: the small vertical accent bar in front of a row title (size is set by the view that uses it) -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <gradient
+        android:angle="270"
+        android:endColor="@color/brand_blue"
+        android:startColor="@color/brand_cyan" />
+    <corners android:radius="2dp" />
+</shape>

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- In-app splash (wStream): black screen, glowing swooshes, W logo, wordmark and a loading bar.
+     Added over MainActivity for a moment by MainActivity.showSplash(), then faded out. -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/splashRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/splash_black"
+    android:clickable="true"
+    android:focusable="false">
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:importantForAccessibility="no"
+        android:scaleType="centerCrop"
+        android:src="@drawable/splash_bg" />
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:gravity="center_horizontal"
+        android:orientation="vertical">
+
+        <ImageView
+            android:layout_width="@dimen/splash_logo_w"
+            android:layout_height="wrap_content"
+            android:adjustViewBounds="true"
+            android:contentDescription="@string/app_name"
+            android:src="@drawable/splash_logo" />
+
+        <ImageView
+            android:layout_width="@dimen/splash_word_w"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/splash_gap"
+            android:adjustViewBounds="true"
+            android:importantForAccessibility="no"
+            android:src="@drawable/splash_wordmark" />
+
+        <FrameLayout
+            android:layout_width="@dimen/splash_bar_w"
+            android:layout_height="@dimen/splash_bar_h"
+            android:layout_marginTop="@dimen/splash_gap"
+            android:background="@drawable/bg_splash_track">
+
+            <View
+                android:id="@+id/splashFill"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@drawable/bg_splash_fill" />
+        </FrameLayout>
+    </LinearLayout>
+</FrameLayout>

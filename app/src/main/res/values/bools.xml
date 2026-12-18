@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Phase 43: true on tablets (smallest width 600dp or more). MainActivity then shows the left sidebar instead of the bottom bar (never on TV). -->
+    <bool name="sidebar_capable">false</bool>
+    <!-- true on wide tablets (width 840dp or more): the sidebar shows labels, categories; false = slim icon rail -->
+    <bool name="sidebar_expanded">false</bool>
+</resources>

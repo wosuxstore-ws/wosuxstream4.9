@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Core colors (names unchanged, wStream values) -->
+    <color name="bg">#000000</color>
+    <color name="surface">#070B14</color>
+    <color name="surface_focus">#0B1A33</color>
+    <color name="accent">#12A8FF</color>
+    <color name="text">#FFFFFF</color>
+    <color name="text_dim">#9AA4B2</color>
+    <color name="logo_bg">#E9ECF2</color>
+
+    <!-- wStream brand colors -->
+    <color name="brand_blue">#0057F5</color>
+    <color name="brand_blue_mid">#008CFF</color>
+    <color name="brand_cyan">#12A8FF</color>
+    <color name="silver">#E2E3E9</color>
+    <color name="silver_dim">#9AA0AA</color>
+    <color name="live_red">#FF4D5A</color>
+    <color name="ok_green">#2EE59D</color>
+    <color name="dead_gray">#5B6475</color>
+    <color name="scrim">#CC000000</color>
+
+    <color name="splash_black">#000000</color>
+
+    <!-- Phase 43: tablet sidebar + premium surfaces -->
+    <color name="side_bg_top">#000000</color>
+    <color name="side_bg_bottom">#000000</color>
+    <color name="side_divider">#0C1A33</color>
+    <color name="side_sel_start">#0A3D99</color>
+    <color name="side_sel_end">#02102E</color>
+    <color name="side_stroke">#1E7BFF</color>
+    <color name="side_text">#C9D1E0</color>
+    <color name="gold">#FFC531</color>
+    <color name="card_promo_start">#061C4D</color>
+    <color name="card_promo_end">#000000</color>
+    <color name="card_promo_stroke">#0A55D6</color>
+</resources>

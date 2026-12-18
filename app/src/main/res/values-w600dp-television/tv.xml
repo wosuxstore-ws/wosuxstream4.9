@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- TV / LCD: same sidebar and sizes as large tablets (values-sw600dp and values-sw600dp-w840dp). Keep the two TV folders identical. -->
+<resources>
+    <bool name="sidebar_capable">true</bool>
+    <bool name="sidebar_expanded">true</bool>
+    <dimen name="side_w">240dp</dimen>
+    <dimen name="screen_pad">32dp</dimen>
+    <dimen name="card_w_row">204dp</dimen>
+    <dimen name="card_h_row">115dp</dimen>
+    <dimen name="card_name_text">14sp</dimen>
+    <dimen name="banner_radius">20dp</dimen>
+    <dimen name="page_pad">32dp</dimen>
+    <dimen name="settings_pad">72dp</dimen>
+    <dimen name="home_top">22dp</dimen>
+</resources>

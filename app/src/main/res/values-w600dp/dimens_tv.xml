@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- TV / wide screens: safe edge for TVs that cut the border, bigger cards and names -->
+    <dimen name="screen_pad">32dp</dimen>
+    <dimen name="card_w_row">168dp</dimen>
+    <dimen name="card_h_row">95dp</dimen>
+    <dimen name="card_name_text">15sp</dimen>
+</resources>

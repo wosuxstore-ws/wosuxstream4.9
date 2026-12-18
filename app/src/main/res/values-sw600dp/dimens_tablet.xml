@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Phase 43: tablets (smallest width 600dp or more) get the "large screen" sizes: roomier margins, bigger cards, rounder banner.
+         smallestWidth outranks the older w600dp files, so these win on tablets (and on big TVs, which already used similar values). -->
+    <dimen name="screen_pad">32dp</dimen>
+    <dimen name="card_w_row">204dp</dimen>
+    <dimen name="card_h_row">115dp</dimen>
+    <dimen name="card_name_text">14sp</dimen>
+    <dimen name="banner_radius">20dp</dimen>
+    <dimen name="page_pad">32dp</dimen>
+    <dimen name="settings_pad">72dp</dimen>
+    <dimen name="home_top">22dp</dimen>
+</resources>

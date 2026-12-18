@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Hero banner background (Phase 22): deep blue to the app background, left to right, plus a soft cyan glow on the left. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="0"
+                android:endColor="#000000"
+                android:startColor="#001B4D" />
+            <corners android:radius="@dimen/card_radius" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:centerX="0.12"
+                android:centerY="0.5"
+                android:endColor="#0012A8FF"
+                android:gradientRadius="260dp"
+                android:startColor="#3312A8FF"
+                android:type="radial" />
+            <corners android:radius="@dimen/card_radius" />
+        </shape>
+    </item>
+</layer-list>
